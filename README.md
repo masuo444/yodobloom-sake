@@ -45,7 +45,7 @@ yodobloom-sake/
 ### 1. APIキーの設定
 
 現在のAPIキー設定:
-- **OpenAI API**: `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`
+- **OpenAI API**: `<OPENAI_API_KEY>`
 - **DeepL API**: `d266de28-0978-4216-bb9d-17f137f6e904:fx`
 
 ### 2. 本番環境へのデプロイ

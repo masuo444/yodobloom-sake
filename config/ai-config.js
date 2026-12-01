@@ -4,7 +4,7 @@
 window.aiConfig = {
     // OpenAI Configuration
     openai: {
-        apiKey: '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',
+        apiKey: '<OPENAI_API_KEY>',
         model: 'gpt-4',
         maxTokens: 1000,
         temperature: 0.7

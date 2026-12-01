@@ -29,7 +29,7 @@ OpenAI/DeepL APIはCORS制限のため、GitHub Pagesでは動作しません。
 #### ステップ2: 環境変数設定
 Netlify管理画面で設定:
 ```
-OPENAI_API_KEY = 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
+OPENAI_API_KEY = <OPENAI_API_KEY>
 DEEPL_API_KEY = d266de28-0978-4216-bb9d-17f137f6e904:fx
 ```
 
@@ -72,7 +72,7 @@ package.json
 #### ステップ2: 環境変数設定
 Vercel管理画面で設定:
 ```
-OPENAI_API_KEY = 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
+OPENAI_API_KEY = <OPENAI_API_KEY>
 DEEPL_API_KEY = d266de28-0978-4216-bb9d-17f137f6e904:fx
 ```
 
